@@ -3,8 +3,8 @@
 class Opsforge < Formula
   desc "Local-first engine: an AI proposes infrastructure changes, you approve"
   homepage "https://github.com/OpsForgeDev/opsforge"
-  url "https://github.com/OpsForgeDev/opsforge/releases/download/v0.0.5/opsforge_0.0.5_darwin_arm64.tar.gz"
-  sha256 "121031f517477a697e868b52a2e6a9cd28b91d4b9524484f641b0547747cf43b"
+  url "https://github.com/OpsForgeDev/opsforge/releases/download/v0.0.6/opsforge_0.0.6_darwin_arm64.tar.gz"
+  sha256 "c5a023f54bfe6fee5e0bfdc8843d639d3135c2c894e5c7abdcd0eac9f6631fd6"
   license "Apache-2.0"
 
   depends_on arch: :arm64
